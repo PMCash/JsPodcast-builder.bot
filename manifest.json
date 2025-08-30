@@ -1,0 +1,20 @@
+{
+  "name": "JsPodcast-builder.bot",
+  "short_name": "JsPodcast-bot",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4a90e2",
+  "icons": [
+    {
+      "src": "mini.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "min.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
